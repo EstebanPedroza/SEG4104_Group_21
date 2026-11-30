@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173e35"><link rel="icon" href="data:,">
+  <title>FreshTrack · Kitchen inventory</title><link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="mast"><div class="wrap top">
+    <div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>FreshTrack</div>
+    <span class="environment">Simulated sensors</span>
+    <button id="account" class="account">Sign in</button>
+  </div></header>
+  <div class="navline"><nav class="wrap" aria-label="Workspace">
+    <button class="nav active" data-tab="inventory" aria-current="page">Inventory</button>
+    <button class="nav" data-tab="activity">Activity log</button>
+    <button class="nav" data-tab="waste">Waste report</button>
+  </nav></div>
+  <main class="wrap">
+    <p id="connection" class="connection" role="alert" hidden></p>
+    <div class="pagehead"><div><h1 id="title">Kitchen inventory</h1><p id="subtitle">Current stock and reorder recommendations for five ingredient stations.</p></div>
+      <div class="actions" id="actions"></div>
+    </div>
+    <div id="notice" role="status" class="notice" hidden></div>
+    <div id="view" aria-busy="true"><p>Loading inventory…</p></div>
+  </main>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div class="dialog-head"><h2 id="dialog-title"></h2>
+    <button type="button" id="close" class="close" aria-label="Close dialog">×</button></div>
+    <div id="dialog-content"></div></dialog>
+  <noscript>Enable JavaScript to view the inventory dashboard.</noscript>
+</body>
+</html>

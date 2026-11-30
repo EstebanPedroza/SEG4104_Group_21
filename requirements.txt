@@ -1,0 +1,2 @@
+# FreshTrack runs on Python 3.12 using only the standard library.
+# There are no third-party runtime or test dependencies.
