@@ -43,7 +43,7 @@ set "FRESHTRACK_TEST_LIVE="
 
 ## Run the container
 
-After adding the Step 11 Docker files, build the image from this folder in CMD. Stop a native server using port 8080 before starting the container.
+Build the image from this folder in CMD. Stop a native server using port 8080 before starting the container.
 
 ```cmd
 docker build -t freshtrack:1.0 .
@@ -51,6 +51,14 @@ docker run --rm -p 127.0.0.1:8080:8080 -v freshtrack-lab-data:/app/data freshtra
 ```
 
 Open http://127.0.0.1:8080. Docker keeps the SQLite database in the named volume when the container stops.
+
+### Run the published image
+
+The image is also published on Docker Hub as [`vinceints/freshtrack`](https://hub.docker.com/r/vinceints/freshtrack) with the tags `1.0` and `latest`. To run it without building locally:
+
+```cmd
+docker run --rm -p 127.0.0.1:8080:8080 -v freshtrack-lab-data:/app/data vinceints/freshtrack:1.0
+```
 
 ## Pilot scope
 
