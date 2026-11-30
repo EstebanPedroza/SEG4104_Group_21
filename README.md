@@ -55,3 +55,9 @@ Open http://127.0.0.1:8080. Docker keeps the SQLite database in the named volume
 ## Pilot scope
 
 The Phase 1 plan covers one restaurant and five physical stations. This lab implements the software workflow using the browser simulator. Station calibration, restaurant deployment, the checking-time study and the 75-reading accuracy test belong to the pilot. The manager places any supplier orders outside FreshTrack.
+
+## Documentation
+
+- [Software Components](docs/COMPONENTS.md)
+- [System Architecture](docs/ARCHITECTURE.md)
+- [Development Methodology](docs/METHODOLOGY.md)
